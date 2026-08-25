@@ -1,0 +1,14 @@
+.fighter-portrait {
+  display: block;
+  animation: portrait-bob 3.4s ease-in-out infinite;
+}
+
+@keyframes portrait-bob {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-2px) scale(1.015);
+  }
+}

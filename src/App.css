@@ -1,0 +1,55 @@
+.app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.game-shell {
+  flex: 1;
+  max-width: 1080px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 18px 16px 48px;
+}
+
+.phase-indicator {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+.phase-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.phase-dot.done {
+  background: var(--green-dim);
+  border-color: var(--green);
+}
+.phase-dot.active {
+  background: var(--green);
+  box-shadow: 0 0 10px rgba(25, 209, 132, 0.7);
+  border-color: var(--green);
+}
+
+.screen-title {
+  text-align: center;
+  font-size: 2.4rem;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.screen-subtitle {
+  text-align: center;
+  color: var(--text-dim);
+  margin-bottom: 26px;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 640px) {
+  .screen-title {
+    font-size: 1.8rem;
+  }
+}

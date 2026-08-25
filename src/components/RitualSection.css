@@ -1,0 +1,57 @@
+.ritual-section {
+  border-top: 1px solid var(--border);
+  background: linear-gradient(180deg, #08090a, #050506);
+  padding: 44px 16px;
+}
+.ritual-section-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.ritual-heading {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--green);
+  text-shadow: 0 0 16px rgba(25, 209, 132, 0.4);
+}
+.ritual-sub {
+  text-align: center;
+  max-width: 640px;
+  margin: 10px auto 28px;
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.ritual-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.ritual-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+.ritual-card-icon {
+  font-size: 1.6rem;
+}
+.ritual-card-title {
+  font-size: 1.05rem;
+  color: var(--text);
+  margin: 8px 0 8px;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+}
+.ritual-card-body {
+  font-size: 0.84rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+  margin: 0;
+}
+.ritual-mainnet-note {
+  text-align: center;
+  margin-top: 28px;
+  color: var(--gold);
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+}

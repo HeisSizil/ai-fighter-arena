@@ -1,0 +1,24 @@
+.app-footer {
+  border-top: 1px solid var(--border);
+  background: #050506;
+  padding: 18px 16px;
+}
+.app-footer-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  text-align: center;
+}
+.footer-logo {
+  height: 26px;
+  width: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
